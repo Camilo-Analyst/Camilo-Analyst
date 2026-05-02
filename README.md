@@ -1,16 +1,28 @@
-## Hi there 👋
+ 👋 Hi, I'm Camilo Ruiz
 
-<!--
-**Camilo-Analyst/Camilo-Analyst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring Data Analyst | Passionate about turning data into insights  
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧠 About Me
+- 📊 I am currently learning data analysis
+- 🐍 Working with Python, SQL, and Power BI
+- 📈 Interested in business insights and data-driven decisions
+- 🚀 Building projects to grow my skills and portfolio
+
+
+🛠 Skills
+- Python (Pandas, Matplotlib)
+- SQL (basic)
+- Excel
+- Power BI (learning)
+
+
+ 📂 Projects
+
+
+
+📫 Contact
+- LinkedIn: (add your link here)
+  
+
+⭐ Always learning and improving
